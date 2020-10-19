@@ -9,7 +9,7 @@ The Half-Earth project is lead by the E.O. Wilson Foundation for Biodiversity. T
 ## Structure of the documentation
 This documentation has two sides: Front End Development and Science. Some topics spread over the two side, for those there are links that allow to go from one side to the other. 
 - Front End Documentation
-- Science Documentation
+- [Science Documentation](https://github.com/Vizzuality/half-earth-v3/wiki/Science-Documentation)
 ### Ownership
 Each page will have a responsible. It is possible to update a page for which one is not the responsible. The reviewing process will be done via Jira. 
 
