@@ -1,12 +1,12 @@
 owner: Greta [gretacv](https://github.com/gretacv)
-# Index
+# Index WIP
 - [ ] metadata service:
 make sure that the designs are kept when adding text in some of the cards as some elements might disappear and are not shown. 
-- labels
-- species data
-- national report cards data
-- human encroachment data
-- [whitelisting services](https://github.com/Vizzuality/half-earth-v3/wiki/Whitelisting-services)
+- [ ] labels
+- [ ] species data
+- [ ] national report cards data
+- [ ] human encroachment data
+- [x] [whitelisting services](https://github.com/Vizzuality/half-earth-v3/wiki/Whitelisting-services)
 
 Check the page on [ArcGIS online](https://github.com/Vizzuality/sci-team-wiki/wiki/ESRI---ArcGIS-Online) at the science wiki.
 
