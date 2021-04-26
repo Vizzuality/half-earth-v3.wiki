@@ -1,6 +1,7 @@
 owner: Greta [gretacv](https://github.com/gretacv)
 # Index
-- metadata service
+[ ] metadata service:
+make sure that the designs are kept when adding text in some of the cards as some elements might disappear and are not shown. 
 - labels
 - species data
 - national report cards data
