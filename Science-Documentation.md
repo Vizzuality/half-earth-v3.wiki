@@ -1,6 +1,6 @@
 owner: Greta [gretacv](https://github.com/gretacv)
 # Index WIP
-- [ ] metadata service 
+- [x] [metadata service](https://github.com/Vizzuality/half-earth-v3/wiki/metadata-service) 
 - [ ] labels
 - [ ] species data
 - [ ] national report cards data
