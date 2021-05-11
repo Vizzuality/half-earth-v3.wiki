@@ -9,5 +9,5 @@ make sure that the designs are kept when adding text in some of the cards as som
 - [x] [whitelisting services](https://github.com/Vizzuality/half-earth-v3/wiki/Whitelisting-services)
 - [x] [reviewing PRs](https://github.com/Vizzuality/half-earth-v3/wiki/Science-review-of-PRs)
 
-Check the page on [ArcGIS online](https://github.com/Vizzuality/sci-team-wiki/wiki/ESRI---ArcGIS-Online) at the science wiki.
+While under construction, check the page on [ArcGIS online](https://github.com/Vizzuality/sci-team-wiki/wiki/ESRI---ArcGIS-Online) at the science wiki.
 
