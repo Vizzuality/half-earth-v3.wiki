@@ -7,7 +7,7 @@ make sure that the designs are kept when adding text in some of the cards as som
 - [ ] national report cards data
 - [ ] human encroachment data
 - [x] [whitelisting services](https://github.com/Vizzuality/half-earth-v3/wiki/Whitelisting-services)
-- [ ] reviewing PRs
+- [x] [reviewing PRs](https://github.com/Vizzuality/half-earth-v3/wiki/Science-review-of-PRs)
 
 Check the page on [ArcGIS online](https://github.com/Vizzuality/sci-team-wiki/wiki/ESRI---ArcGIS-Online) at the science wiki.
 
